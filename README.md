@@ -157,9 +157,9 @@ seaborn>=0.11
 
 ## 👤 Author
 
-**Your Name**  
+**Uday Kumar**  
 📧 your.email@example.com  
-🔗 [LinkedIn](https://linkedin.com/in/yourprofile) | [GitHub](https://github.com/yourusername)
+🔗 [LinkedIn] (https://www.linkedin.com/in/uday-kumar-4a7095380/) | [GitHub](https://github.com/udaykum-math)
 
 ---
 
